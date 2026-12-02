@@ -1,16 +1,12 @@
-# 👾 BITARIA — Escola de Tecnologia
+# BITARIA — Escola de Tecnologia
 
 <div align="center">
 
-  <img src="./assets/logo-bitaria.png"
-       alt="Bitaria — Escola de Tecnologia"
-       width="280" />
-
-  <br>
-
-  <img src="./assets/bitara.png"
-       alt="Bitara — Mascote oficial"
-       width="200" />
+  <img
+    src="./assets/logo/logo-horizontal-com-mascote.png"
+    alt="Bitaria — Escola de Tecnologia"
+    width="650"
+  />
 
   <h2>Transformando ideias em código.</h2>
 
@@ -20,9 +16,12 @@
     </strong>
   </p>
 
-![Educação](https://img.shields.io/badge/Educação-24163E?style=for-the-badge)
-![Programação](https://img.shields.io/badge/Programação-8B5CF6?style=for-the-badge)
-![Tecnologia](https://img.shields.io/badge/Tecnologia-C34DC6?style=for-the-badge)
+  <a href="https://plataforma-ensino-chi.vercel.app">
+    <img src="https://img.shields.io/badge/Plataforma_Bitaria-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:bitariaensino@gmail.com">
+    <img src="https://img.shields.io/badge/Contato-C34DC6?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 
 </div>
 
@@ -43,8 +42,8 @@ gamificação e acompanhamento individualizado,
 cada aluno evolui no seu próprio ritmo.
 
 ## 🎯 Nossa metodologia
-
 Nossa metodologia é fundamentada em quatro pilares:
+<div align="center">
 
 | Pilar | Propósito |
 | --- | --- |
@@ -52,6 +51,7 @@ Nossa metodologia é fundamentada em quatro pilares:
 | 🧪 Experimentação | Testar, investigar e aprender fazendo. |
 | 💻 Criação | Transformar conhecimentos em projetos. |
 | 🚀 Evolução | Desenvolver autonomia e ampliar habilidades. |
+</div>
 
 ## 🛠️ Tecnologias de aprendizagem
 
